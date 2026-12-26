@@ -25,10 +25,15 @@ A MERN incident-management app with a React + Vite dashboard and an Express + Mo
 
    The API listens on `http://localhost:5000` by default. `CLIENT_ORIGIN` controls the allowed frontend origin.
 
-4. In another terminal, install and start the frontend:
+4. In another terminal:
 
+   **Install frontend dependencies:**
    ```powershell
    npm install --prefix .\frontend
+   ```
+
+   **Start frontend development server:**
+   ```powershell
    npm run dev --prefix .\frontend
    ```
 
